@@ -4,6 +4,8 @@ GDevelop 5 ile yapılmış, kuş bakışı araba park etme oyunu. 20 bölüm, 5 
 
 **Oyna:** https://s1morgaq.github.io/park-ustasi/
 
+**Windows için indir:** [game-windows.exe](https://github.com/S1morgaq/park-ustasi/releases/latest/download/game-windows.exe) (110 MB)
+
 | Tuş | Ne yapar |
 |---|---|
 | Ok tuşları / WASD | Gaz, geri, direksiyon |
