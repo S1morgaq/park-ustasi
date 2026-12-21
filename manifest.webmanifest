@@ -1,0 +1,23 @@
+{
+ "name": "Park Ustası",
+ "short_name": "Park Ustası",
+ "id": "com.example.parkustasi",
+ "description": "Kuş bakışı araba park etme oyunu.",
+ "orientation": "landscape",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#10203a",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "favicon.png",
+   "sizes": "256x256",
+   "type": "image/png"
+  }
+ ],
+ "lang": "tr",
+ "theme_color": "#10203a"
+}
